@@ -739,3 +739,13 @@ html.light .work__badge { border-color: rgba(0,168,90,.2); }
     .header__right img { height: auto; width: 100%; object-fit: contain; opacity: var(--hero-img-opacity); mask-image: none; -webkit-mask-image: none; }
     .about { grid-template-columns: 1fr 340px; align-items: center; }
 }
+
+/* Equal-height project cards */
+.work {
+    display: flex;
+}
+
+.work__box {
+    flex: 1;
+    height: auto;
+}
